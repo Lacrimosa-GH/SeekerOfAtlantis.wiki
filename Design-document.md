@@ -14,7 +14,8 @@ Each Creature in combat has a turn. On a turn a character can do a single “act
 # Statistics for creatures
 
 
-## Initiative - Decides the “Turn-order” A dice is rolled. Each creature gets this assigned as their initiative. When the dice is rolled the creature's speed stat is added to the result, meaning that some characters will go first more often if their speed is high.
+## Initiative
+Decides the “Turn-order” A dice is rolled. Each creature gets this assigned as their initiative. When the dice is rolled the creature's speed stat is added to the result, meaning that some characters will go first more often if their speed is high.
 
 Speed. A variable for a creature type. For both challenges and player characters. Is added to the initiative at the beginning when establishing turn order.
 
