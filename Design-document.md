@@ -17,7 +17,8 @@ Each Creature in combat has a turn. On a turn a character can do a single “act
 ## Initiative
 Decides the “Turn-order” A dice is rolled. Each creature gets this assigned as their initiative. When the dice is rolled the creature's speed stat is added to the result, meaning that some characters will go first more often if their speed is high.
 
-## Speed. A variable for a creature type. For both challenges and player characters. Is added to the initiative at the beginning when establishing turn order.
+## Speed
+A variable for a creature type. For both challenges and player characters. Is added to the initiative at the beginning when establishing turn order.
 
 ## Hitpoints 
 each creature has x amount of hitpoints that both decrease and increase during the combat phase, while never passing the max health value of the creature. When it reaches 0 the character has died
