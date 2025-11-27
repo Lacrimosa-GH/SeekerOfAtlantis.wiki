@@ -24,15 +24,15 @@ each creature has x amount of hitpoints that both decrease and increase during t
 Maxhealth  
 the max amount of health a creature can have.
 
-##Mind 
+## Mind 
 The mind decides the ability (chance of success, accuracy, dmg, etc.) for each character to use magic, but also how sane they are. Some attacks damage the sanity of a player which is set by their mind. The max value of mind is the max value of sanity. Mind value is expended when casting magic.
 Max Sanity 
 is the maximum value  a character can have. Their Insanity is measured by sanity - maxsanity. 
 
-##Insanity  
+## Insanity  
 A variable containing an int. Each crewmember has their individual value. It 
 
-##Sanity 
+## Sanity 
 only the player's characters have sanity. If their sanity is reduced to a zero, a random table is rolled. On the table are consequences for the character's mind being pushed to its limit. The result can be good and bad. 
 Accuracy
 How accurate a character is, opposes the dodge stat ranges from 0-99 for most characters. When attack is made, the dodge of the opponent is subtracted and 
